@@ -1,0 +1,8 @@
+# Local Kiro state (chat history, caches, sessions)
+*.db
+*.sqlite
+*.log
+*.tmp
+*.cache
+sessions/
+history/
